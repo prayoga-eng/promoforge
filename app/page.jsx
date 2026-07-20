@@ -148,7 +148,7 @@ export default function Home() {
             </button>
           </div>
           {error && <p className="error">{error}</p>}
-          {warning && <p className="error">{warning}</p>}
+          {warning && <p className="demo-notice">{warning}</p>}
           <p className="fineprint">
             PromoForge asks for original, non-infringing content and avoids copyrighted images,
             third-party trademarks, and copyrighted music in generated design guidance.
